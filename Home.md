@@ -1,0 +1,9 @@
+Come sopracitato dal titolo il nome del mio progetto è Etiamanere.
+Il nome deriva dal connubio di due parole latine "Etia" (Bene) e "Manere" (Stare) ed è stato ideato dal sottoscritto per evidenziare le finalità del progetto.
+
+OBIETTIVO:
+la finalità del progetto è quella di disporre una sezione in cui l'utente potrà registrarsi al sito e quindi poi successivamente creare il proprio account su cui potrà collegarsi tramite login. Questo sito web è stato creato per dare la possibilità agli utenti di poter inserire le proprie generalità e, in base ad esse, verrà calcolato il proprio metabolismo basale e inoltre di scaricare in formato PDF una scheda di allenamento. 
+
+CARATTERISTICHE:
+Il fronted verrà realizzato con Bootstrap. Linguaggi utilizzati: HTML/CSS. 
+
