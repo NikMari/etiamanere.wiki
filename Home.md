@@ -7,4 +7,4 @@ La finalità del progetto è quella di disporre una sezione in cui l'utente potr
 
 CARATTERISTICHE:
 Il fronted verrà realizzato con Bootstrap. Linguaggi utilizzati: HTML/CSS/JavaScript.
-Il backend verrà realizzato con PHP e MySQL.
+Il backend verrà realizzato con PHP e MySQL. 
