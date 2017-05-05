@@ -10,7 +10,7 @@ The register/login page will be structured with PHP and MySQL.
 
 ## Database
 
-Database contains a table named <strong>users</strong with the data for the registration.
+Database contains a table named <strong>users</strong> with the data for the registration.
 
 `
 <?php     //Connect Database
