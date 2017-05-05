@@ -6,7 +6,8 @@ Frontend Part include:
 - etiamanere.js (JavaScript Language with jQuery Library)
 
 ## index.html 
-You can view how are structured nav and section about Etiamanere.
+Sections:
+* Header
 ## etiamanere.css 
 You can find all the style of the template.
 ## etiamanere.js 
