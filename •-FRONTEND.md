@@ -5,8 +5,17 @@ Frontend Part include:
 - bootstrap.css / bootstrap.min.css (The framework)
 - etiamanere.js (JavaScript Language with jQuery Library)
 
-On index.html you can view how are structured nav and section about Etiamanere.
-On etiamanere.css you can find all the style of the template.
-On etiamanere.js you can find script about navbar collapse and Google Maps.
+## index.html 
+You can view how are structured nav and section about Etiamanere.
+
+***
+
+## etiamanere.css 
+You can find all the style of the template.
+
+***
+
+## etiamanere.js 
+You can find script about navbar collapse and Google Maps.
 
 <strong><font color="red">Don't touch bootstrap.css / bootstrap.min.css</font></strong>
