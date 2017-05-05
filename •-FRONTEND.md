@@ -7,14 +7,8 @@ Frontend Part include:
 
 ## index.html 
 You can view how are structured nav and section about Etiamanere.
-
-***
-
 ## etiamanere.css 
 You can find all the style of the template.
-
-***
-
 ## etiamanere.js 
 You can find script about navbar collapse and Google Maps.
 
