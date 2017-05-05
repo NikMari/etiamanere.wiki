@@ -8,6 +8,10 @@ Frontend Part include:
 ## index.html 
 Sections:
 * Header
+* About
+* Sign Up
+* Contact
+
 ## etiamanere.css 
 You can find all the style of the template.
 ## etiamanere.js 
