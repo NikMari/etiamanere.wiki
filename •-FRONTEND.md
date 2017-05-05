@@ -9,4 +9,4 @@ In index.html you can view how are structured nav and section about Etiamanere.
 In etiamanere.css you can find all the style of the template.
 In etiamanere.js you can find script about navbar collapse and Google Maps.
 
-<strong><font color="red">Don't touch bootstrap.css</font></strong>
+<strong><font color="red">Don't touch bootstrap.css / bootstrap.min.css</font></strong>
