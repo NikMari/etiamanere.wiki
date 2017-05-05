@@ -1,1 +1,1 @@
-<p align="center">### In this section you can view how is structured Etiamanere project.</p>
+<p align="center"><strong>In this section you can view how is structured Etiamanere project.</strong></p>
