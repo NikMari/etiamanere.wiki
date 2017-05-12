@@ -2,7 +2,7 @@ The register/login page will be structured with PHP and MySQL.
 
 ## DATA:
 
-- Username
+- User
 - Password
 - E-mail address
 - Gender
