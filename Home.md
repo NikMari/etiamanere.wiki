@@ -1,5 +1,5 @@
 Nome del progetto: Etiamanere.
-Il nome deriva dal connubio di due parole latine "Etia" (Bene) e "Manere" (Stare) ed è stato ideato dal Nicolò Mari per evidenziare le finalità del progetto.
+Il nome deriva dal connubio di due parole latine e indica un programma adatto a tutti (16+), mantenersi in forma a tutte le età.
 
 <strong>OBIETTIVO:</strong>
 
