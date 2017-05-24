@@ -16,13 +16,13 @@
             1.1.5.5. Matrice delle Responsabilita'
      
  ### 1.2. PROGETTAZIONE di dettaglio 
-       1.2.1. scomposizione in moduli elementari (Archittettura di dettaglio [funzioni e interfaccie tra moduli])
-       1.2.2. integrazione di sistema (intgrazione dei singoli moduli)
+       1.2.1. scomposizione in moduli elementari 
+       1.2.2. integrazione di sistema 
  
  ### 1.3. REALIZZAZIONE/IMPLEMENTAZIONE 
  
  ### 1.4. COLLAUDO & TEST 
-       1.4.1. Piano di collaudo (elenco tests di verifica per ogni specifica esterna)
+       1.4.1. Piano di collaudo 
        1.4.2. esecuzione test e documentazione risultati
  
  ### 1.5. Rilascio 
