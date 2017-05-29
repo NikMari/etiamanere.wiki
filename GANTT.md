@@ -1,1 +1,0 @@
-![](https://github.com/NikMari/etiamanere/blob/master/imgDoc/gant.png)
